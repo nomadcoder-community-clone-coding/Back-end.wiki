@@ -1,5 +1,6 @@
 ```
 description: 카테고리 목록 반환
+홈페이지 요청 시 카테고리 정보를 호출하여 프론트에서 보여줄 수 있습니다.
 ```
 ### Attribute Definition
 | attribute | data type | description                               |
