@@ -4,9 +4,9 @@ description: 카테고리 목록 반환
 ### Attribute
 | attribute | data type | description                               |
 | :-------: | :-------: | ----------------------------------------- |
-|    id     |    int    | category 고유의 id                        |
-|   name    |  string   | category 이름                             |
-|  postNum  |    int    | 해당 category에 써진 글 수 (logic 구현 O) |
+|    id     |    Long | category 고유의 id                        |
+|   name    |  String   | category 이름                             |
+|  postNum  |    Long    | 해당 category에 써진 글 수 (logic 구현 O) |
 
 
 ### Response example
