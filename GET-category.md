@@ -1,7 +1,7 @@
 ```
 description: 카테고리 목록 반환
 ```
-### Attribute
+### Attribute Definition
 | attribute | data type | description                               |
 | :-------: | :-------: | ----------------------------------------- |
 |    id     |    Long | category 고유의 id                        |
