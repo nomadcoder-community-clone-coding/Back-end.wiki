@@ -17,28 +17,49 @@ description: 카테고리 선택 시 해당 카테고리의 게시물 리스트 
 ### Response Example
 최신 순으로 정렬되어 있음.
 ```json
-// http://localhost:8080/category/5
+// http://localhost:8080/category/3
 
 [
   {
-    "id": 2,
-    "title": "dsf",
-    "category": "bla-bla",
-    "writerPhoto": null,
-    "createdDate": "2011-08-22T06:03:18.000+00:00",
-    "writer": "sdfsdf",
-    "commentNum": 34,
-    "likes": 12
+   "id":8,
+   "title":"코코아톡 17기 첼린지 후기",
+   "category":"html_css",
+   "writer":"dmdtkrlfdn",
+   "writerPhoto":null,
+   "createdDate":"2021-05-26T15:00:00.000+00:00",
+   "commentNum":1,
+   "likes":3
   },
   {
-    "id": 1,
-    "title": "제목",
-    "category": "bla-bla",
-    "writerPhoto": null,
-    "createdDate": "2011-08-21T05:11:09.000+00:00",
-    "writer": "lynn",
-    "commentNum": 12,
-    "likes": 3
+   "id":7,
+   "title":"코코아톡 17기 챌린지 후기!",
+   "category":"html_css",
+   "writer":"jywoo9",
+   "writerPhoto":null,
+   "createdDate":"2021-05-26T15:00:00.000+00:00",
+   "commentNum":1,
+   "likes":3
+  },
+  {
+   "id":5,
+   "title":"코코아톡 17기 챌린지 후기",
+   "category":"html_css",
+   "writer":"ckh2156",
+   "writerPhoto":null,
+   "createdDate":"2021-05-27T15:00:00.000+00:00",
+   "commentNum":2,
+   "likes":4
+  },
+  {
+   "id":2,
+   "title":"CSS Master course 후기",
+   "category":"html_css",
+   "writer":"utillyong",
+   "writerPhoto":null,
+   "createdDate":"2021-05-30T08:17:00.000+00:00",
+   "commentNum":0,
+   "likes":0
   }
+
 ]
 ```
