@@ -17,7 +17,7 @@ description: 카테고리 선택 시 해당 카테고리의 게시물 리스트 
 ### Response Example
 최신 순으로 정렬되어 있음.
 ```json
-// http://localhost:8080/category/3
+// http://localhost:8080/category/1
 
 [
  {
