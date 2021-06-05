@@ -7,6 +7,7 @@ description: 카테고리 선택 시 해당 카테고리의 게시물 리스트 
 |     id      |         Long         | post 고유의 id      |
 |    title    |        String        | 제목                |
 |  category   |        String        | 카테고리 이름       |
+|  categoryId   |        Long| 카테고리 id       |
 |   writer    |        String        | 글쓴이              |
 | writerPhoto |        String        | 글쓴이의 프로필사진 |
 | createdDate | String | 생성된 지 얼마나 되었는지에 대한 정보            |
