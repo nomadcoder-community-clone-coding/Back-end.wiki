@@ -22,7 +22,21 @@ CREATE TABLE `post` (
 
 dml - initial data
 ```sql
-
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (1, "all");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (2, "to-do-list");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (3, "html_css");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (4, "javascript");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (5, "bla-bla");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (6, "python");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (7, "side_projects");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (8, "hello");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (9, "dev_resources");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (10, "jobs");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (11, "react");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (12, "uber_eats");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (13, "announcement");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (14, "instaclone");
+INSERT INTO `nomadclone`.`category` (`id`, `name`) VALUES (15, "type_test");
 
 INSERT INTO `nomadclone`.`post` (`id`, `title`, `writer`, `created_date`, `category_id`, `likes`, `comment_num`, `content`) VALUES ('1', '코린이도 뚝딱! 👻 심리테스트 👻 만들기! 상품은 호캉스?!', 'lynn', '2 weeks ago', '1', '16', '10', '작지만 하나라도 결과물을 직접 만들어보는건 어때요?');
 INSERT INTO `nomadclone`.`post` (`id`, `title`, `writer`, `created_date`, `category_id`, `likes`, `comment_num`, `content`) VALUES ('2', 'CSS Master course 후기', 'utillyong', '3 days ago', '1', '0', '0', '졸업과제 냈습니당. 이미지 관련하여 혼내지는 말아주세요...ㅋㅋ');
