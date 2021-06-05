@@ -56,4 +56,13 @@ UPDATE `post` SET `writer_photo` = "https://d1telmomo28umc.cloudfront.net/media/
 UPDATE `post` SET `writer_photo` = "https://d1telmomo28umc.cloudfront.net/media/public/avatars/rinezec317-1621306743.jpg" WHERE id=7;
 UPDATE `post` SET `writer_photo` = "https://d1telmomo28umc.cloudfront.net/media/public/avatars/applelover123123123-1621750639.jpg" WHERE id=8;
 
+UPDATE `post` SET `category_id` = 15 WHERE id=1;
+UPDATE `post` SET `category_id` = 3 WHERE id=2;
+UPDATE `post` SET `category_id` = 5 WHERE id=3;
+UPDATE `post` SET `category_id` = 15 WHERE id=4;
+UPDATE `post` SET `category_id` = 3 WHERE id=5;
+UPDATE `post` SET `category_id` = 15 WHERE id=6;
+UPDATE `post` SET `category_id` = 3 WHERE id=7;
+UPDATE `post` SET `category_id` = 3 WHERE id=8;
+
 ```
