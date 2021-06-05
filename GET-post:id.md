@@ -9,7 +9,7 @@ description: 한 게시물의 상세 정보를 반환
 |   content   |        String        | 내용                |
 |  category   |        String        | 카테고리 이름       |
 | categoryId  |         Long         | 카테고리 고유의 id -> 클릭 시 GET /category/:id를 호출하는 것도 좋을 것 같아서 혹시 몰라 json으로 보내드립니다!  |
-| createdDate | String | 생성된 지 며칠 후인지에 대한 정보            |
+| createdDate | String | 생성된 지 얼마나 되었는지에 대한 정보            |
 | commentNum  |         Int          | 댓글 수             |
 |   writer    |        String        | 글쓴이              |
 | writerPhoto |        String        | 글쓴이의 프로필사진 |
